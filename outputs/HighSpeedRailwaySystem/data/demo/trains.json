@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "trains": [
+    {
+      "runID": "DEMO-N1",
+      "trainNumber": "G701",
+      "serviceDate": "2026-12-20",
+      "stations": [
+        {"stationName": "云港东", "arrivalTime": null, "departureTime": "2026-12-20T23:30:00+08:00"},
+        {"stationName": "青屿", "arrivalTime": "2026-12-20T23:52:00+08:00", "departureTime": "2026-12-20T23:55:00+08:00"},
+        {"stationName": "星川", "arrivalTime": "2026-12-21T00:15:00+08:00", "departureTime": "2026-12-21T00:18:00+08:00"},
+        {"stationName": "松湖", "arrivalTime": "2026-12-21T00:37:00+08:00", "departureTime": "2026-12-21T00:40:00+08:00"},
+        {"stationName": "岚城南", "arrivalTime": "2026-12-21T01:02:00+08:00", "departureTime": null}
+      ],
+      "segmentFares": [
+        {"second": 1700, "first": 3400, "business": 5100},
+        {"second": 2200, "first": 4400, "business": 6600},
+        {"second": 1650, "first": 3300, "business": 4950},
+        {"second": 2450, "first": 4900, "business": 7350}
+      ],
+      "seats": [
+        {"seatID": "01-01A", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "01-01B", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "01-01C", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01D", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01F", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01A", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01B", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "02-01C", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01D", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01F", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "03-01A", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "A", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "03-01C", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "C", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01D", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "D", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01F", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "F", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "04-01A", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "A", "seatClass": "business", "seatPosition": "window"},
+        {"seatID": "04-01C", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "C", "seatClass": "business", "seatPosition": "aisle"},
+        {"seatID": "04-01F", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "F", "seatClass": "business", "seatPosition": "window"}
+      ]
+    },
+    {
+      "runID": "DEMO-E1",
+      "trainNumber": "D305",
+      "serviceDate": "2026-12-20",
+      "stations": [
+        {"stationName": "云港东", "arrivalTime": null, "departureTime": "2026-12-20T19:15:00+08:00"},
+        {"stationName": "青屿", "arrivalTime": "2026-12-20T19:43:00+08:00", "departureTime": "2026-12-20T19:46:00+08:00"},
+        {"stationName": "星川", "arrivalTime": "2026-12-20T20:10:00+08:00", "departureTime": "2026-12-20T20:13:00+08:00"},
+        {"stationName": "松湖", "arrivalTime": "2026-12-20T20:43:00+08:00", "departureTime": "2026-12-20T20:46:00+08:00"},
+        {"stationName": "岚城南", "arrivalTime": "2026-12-20T21:13:00+08:00", "departureTime": null}
+      ],
+      "segmentFares": [
+        {"second": 1300, "first": 2600, "business": 3900},
+        {"second": 1900, "first": 3800, "business": 5700},
+        {"second": 1400, "first": 2800, "business": 4200},
+        {"second": 1950, "first": 3900, "business": 5850}
+      ],
+      "seats": [
+        {"seatID": "01-01A", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "01-01B", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "01-01C", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01D", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01F", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01A", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01B", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "02-01C", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01D", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01F", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "03-01A", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "A", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "03-01C", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "C", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01D", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "D", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01F", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "F", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "04-01A", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "A", "seatClass": "business", "seatPosition": "window"},
+        {"seatID": "04-01C", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "C", "seatClass": "business", "seatPosition": "aisle"},
+        {"seatID": "04-01F", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "F", "seatClass": "business", "seatPosition": "window"}
+      ]
+    },
+    {
+      "runID": "DEMO-S1",
+      "trainNumber": "G815",
+      "serviceDate": "2026-12-20",
+      "stations": [
+        {"stationName": "云港东", "arrivalTime": null, "departureTime": "2026-12-20T21:20:00+08:00"},
+        {"stationName": "青屿", "arrivalTime": "2026-12-20T21:40:00+08:00", "departureTime": "2026-12-20T21:43:00+08:00"},
+        {"stationName": "星川", "arrivalTime": "2026-12-20T22:00:00+08:00", "departureTime": "2026-12-20T22:03:00+08:00"},
+        {"stationName": "松湖", "arrivalTime": "2026-12-20T22:21:00+08:00", "departureTime": "2026-12-20T22:24:00+08:00"},
+        {"stationName": "岚城南", "arrivalTime": "2026-12-20T22:46:00+08:00", "departureTime": null}
+      ],
+      "segmentFares": [
+        {"second": 1800, "first": 3600, "business": 5400},
+        {"second": 2400, "first": 4800, "business": 7200},
+        {"second": 1700, "first": 3400, "business": 5100},
+        {"second": 2600, "first": 5200, "business": 7800}
+      ],
+      "seats": [
+        {"seatID": "01-01A", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "01-01B", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "01-01C", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01D", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01F", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01A", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01B", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "02-01C", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01D", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01F", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "03-01A", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "A", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "03-01C", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "C", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01D", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "D", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01F", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "F", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "04-01A", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "A", "seatClass": "business", "seatPosition": "window"},
+        {"seatID": "04-01C", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "C", "seatClass": "business", "seatPosition": "aisle"},
+        {"seatID": "04-01F", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "F", "seatClass": "business", "seatPosition": "window"}
+      ]
+    },
+    {
+      "runID": "DEMO-N2",
+      "trainNumber": "G701",
+      "serviceDate": "2026-12-21",
+      "stations": [
+        {"stationName": "云港东", "arrivalTime": null, "departureTime": "2026-12-21T23:30:00+08:00"},
+        {"stationName": "青屿", "arrivalTime": "2026-12-21T23:52:00+08:00", "departureTime": "2026-12-21T23:55:00+08:00"},
+        {"stationName": "星川", "arrivalTime": "2026-12-22T00:15:00+08:00", "departureTime": "2026-12-22T00:18:00+08:00"},
+        {"stationName": "松湖", "arrivalTime": "2026-12-22T00:37:00+08:00", "departureTime": "2026-12-22T00:40:00+08:00"},
+        {"stationName": "岚城南", "arrivalTime": "2026-12-22T01:02:00+08:00", "departureTime": null}
+      ],
+      "segmentFares": [
+        {"second": 1700, "first": 3400, "business": 5100},
+        {"second": 2200, "first": 4400, "business": 6600},
+        {"second": 1650, "first": 3300, "business": 4950},
+        {"second": 2450, "first": 4900, "business": 7350}
+      ],
+      "seats": [
+        {"seatID": "01-01A", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "01-01B", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "01-01C", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01D", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01F", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01A", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01B", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "02-01C", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01D", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01F", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "03-01A", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "A", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "03-01C", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "C", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01D", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "D", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01F", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "F", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "04-01A", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "A", "seatClass": "business", "seatPosition": "window"},
+        {"seatID": "04-01C", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "C", "seatClass": "business", "seatPosition": "aisle"},
+        {"seatID": "04-01F", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "F", "seatClass": "business", "seatPosition": "window"}
+      ]
+    },
+    {
+      "runID": "DEMO-X201",
+      "trainNumber": "C201",
+      "serviceDate": "2026-12-20",
+      "stations": [{"stationName": "海岬", "arrivalTime": null, "departureTime": "2026-12-20T20:35:00+08:00"}, {"stationName": "青屿", "arrivalTime": "2026-12-20T21:10:00+08:00", "departureTime": null}],
+      "segmentFares": [{"second": 1400, "first": 2800, "business": 4200}],
+      "seats": [
+        {"seatID": "01-01A", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "01-01B", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "01-01C", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01D", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01F", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01A", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01B", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "02-01C", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01D", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01F", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "03-01A", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "A", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "03-01C", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "C", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01D", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "D", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01F", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "F", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "04-01A", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "A", "seatClass": "business", "seatPosition": "window"},
+        {"seatID": "04-01C", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "C", "seatClass": "business", "seatPosition": "aisle"},
+        {"seatID": "04-01F", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "F", "seatClass": "business", "seatPosition": "window"}
+      ]
+    },
+    {
+      "runID": "DEMO-X202",
+      "trainNumber": "C202",
+      "serviceDate": "2026-12-20",
+      "stations": [{"stationName": "青屿", "arrivalTime": null, "departureTime": "2026-12-20T21:50:00+08:00"}, {"stationName": "星川", "arrivalTime": "2026-12-20T22:10:00+08:00", "departureTime": null}],
+      "segmentFares": [{"second": 3000, "first": 6000, "business": 9000}],
+      "seats": [
+        {"seatID": "01-01A", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "01-01B", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "01-01C", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01D", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01F", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01A", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01B", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "02-01C", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01D", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01F", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "03-01A", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "A", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "03-01C", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "C", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01D", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "D", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01F", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "F", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "04-01A", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "A", "seatClass": "business", "seatPosition": "window"},
+        {"seatID": "04-01C", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "C", "seatClass": "business", "seatPosition": "aisle"},
+        {"seatID": "04-01F", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "F", "seatClass": "business", "seatPosition": "window"}
+      ]
+    },
+    {
+      "runID": "DEMO-X203",
+      "trainNumber": "C203",
+      "serviceDate": "2026-12-20",
+      "stations": [{"stationName": "青屿", "arrivalTime": null, "departureTime": "2026-12-20T21:17:00+08:00"}, {"stationName": "星川", "arrivalTime": "2026-12-20T21:39:00+08:00", "departureTime": null}],
+      "segmentFares": [{"second": 1000, "first": 2000, "business": 3000}],
+      "seats": [
+        {"seatID": "01-01A", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "01-01B", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "01-01C", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01D", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01F", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01A", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01B", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "02-01C", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01D", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01F", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "03-01A", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "A", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "03-01C", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "C", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01D", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "D", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01F", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "F", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "04-01A", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "A", "seatClass": "business", "seatPosition": "window"},
+        {"seatID": "04-01C", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "C", "seatClass": "business", "seatPosition": "aisle"},
+        {"seatID": "04-01F", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "F", "seatClass": "business", "seatPosition": "window"}
+      ]
+    },
+    {
+      "runID": "DEMO-X204",
+      "trainNumber": "C204",
+      "serviceDate": "2026-12-20",
+      "stations": [{"stationName": "星川", "arrivalTime": null, "departureTime": "2026-12-20T22:30:00+08:00"}, {"stationName": "云岭北", "arrivalTime": "2026-12-20T23:00:00+08:00", "departureTime": null}],
+      "segmentFares": [{"second": 1800, "first": 3600, "business": 5400}],
+      "seats": [
+        {"seatID": "01-01A", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "01-01B", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "01-01C", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01D", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01F", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01A", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01B", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "02-01C", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01D", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01F", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "03-01A", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "A", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "03-01C", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "C", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01D", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "D", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01F", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "F", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "04-01A", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "A", "seatClass": "business", "seatPosition": "window"},
+        {"seatID": "04-01C", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "C", "seatClass": "business", "seatPosition": "aisle"},
+        {"seatID": "04-01F", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "F", "seatClass": "business", "seatPosition": "window"}
+      ]
+    },
+    {
+      "runID": "DEMO-X205",
+      "trainNumber": "C205",
+      "serviceDate": "2026-12-20",
+      "stations": [{"stationName": "云岭北", "arrivalTime": null, "departureTime": "2026-12-20T23:32:00+08:00"}, {"stationName": "雪原", "arrivalTime": "2026-12-21T00:30:00+08:00", "departureTime": null}],
+      "segmentFares": [{"second": 2600, "first": 5200, "business": 7800}],
+      "seats": [
+        {"seatID": "01-01A", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "01-01B", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "01-01C", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01D", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "01-01F", "carriageNumber": 1, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01A", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "A", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "02-01B", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "B", "seatClass": "second", "seatPosition": "middle"},
+        {"seatID": "02-01C", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "C", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01D", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "D", "seatClass": "second", "seatPosition": "aisle"},
+        {"seatID": "02-01F", "carriageNumber": 2, "rowNumber": 1, "seatLabel": "F", "seatClass": "second", "seatPosition": "window"},
+        {"seatID": "03-01A", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "A", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "03-01C", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "C", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01D", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "D", "seatClass": "first", "seatPosition": "aisle"},
+        {"seatID": "03-01F", "carriageNumber": 3, "rowNumber": 1, "seatLabel": "F", "seatClass": "first", "seatPosition": "window"},
+        {"seatID": "04-01A", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "A", "seatClass": "business", "seatPosition": "window"},
+        {"seatID": "04-01C", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "C", "seatClass": "business", "seatPosition": "aisle"},
+        {"seatID": "04-01F", "carriageNumber": 4, "rowNumber": 1, "seatLabel": "F", "seatClass": "business", "seatPosition": "window"}
+      ]
+    }
+  ]
+}

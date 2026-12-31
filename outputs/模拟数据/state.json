@@ -1,0 +1,5690 @@
+{
+    "mode": "local",
+    "nextOrderSequence": 86,
+    "nextWaitSequence": 35,
+    "operationLogs": [
+        {
+            "description": "购票成功",
+            "logID": "41d0028ee2564b57946fc6818cfc84c3",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000001-6D2E731029D8",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "7aa7955649a14121b3d5eb521709d563",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000002-63BF539A8080",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "2cefd8f274bd4776af13aba1e8867d6d",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000003-BDF311B20722",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "daf98c9204fe40b4b6aeff2b8282ceb2",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000004-5769FD03C8A9",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "217eec0c14424739ae91e8c213fee590",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000005-953BA11B0985",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "d62f08d93f6f4a53a7359d8b6ac587af",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000006-1474656C19C5",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "50b2f594c4024fb69a2e0f784659eb2f",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000007-4123CCE55BFA",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "a53d5742c431467992614747941f3046",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000008-1AD9DDBB65DF",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "09fc76d7d9484f29822411c36f9f0b72",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000009-599055EB2346",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "b9a68ecf648a4dfdbc530569ace7c5e6",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000010-E7E312ECE6A1",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "ddb934c4b4454abc9c1d32af787ce264",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000011-DB761006D4EB",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "1cc5c68ad9864b628b1711d3f58584f0",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000012-A2ACD35550E9",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "f1b15bd03abd4af5b59766a82e9b6e3d",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000013-BCB51FC1B5C0",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "702f4909e205460d9c1b70fd4acb618a",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000014-BAB62C11AF00",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "9197ceefcfb44f93be8a8130126d8740",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000015-095121FBDD2E",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "99377359b5124d4388fc65044c580faf",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000016-E56F2E72494D",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "3ea850fcc09a46e68246ae00e6dfcda7",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000017-CFEE7FFB2300",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "f26d6eab985347dd99131d997803ef83",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000018-9564F4B7FDC6",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "77f012d1880e4b1085a39d1ec2409f05",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000019-963ABC8936CF",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "10f2160aafa84ea2b74c06b77214b519",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000020-C1095FD3FA5E",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "959362876d264f24b305ea39cb0f2503",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000021-425568B7CF70",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "bfdf45f0083e475e81e1a4c816c02e5f",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000022-4D280F836FBA",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "a9fe56f001584f5da6d3dd3e6ce93828",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000023-3CF538230E06",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "6709bd86ce18405eb621aadfad02b2a9",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000024-E2FCC9B09EB2",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "421393464c0448e19531e49f581a5176",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000025-2E74FDA4CFAA",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "be1ef5372fec475d83c2a4dc461e7cd2",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000026-CF147938E232",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "1ef4ef22bf684857be059d3f449c1752",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000027-4A50A7AB9B0C",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "be222663bd324be8b298196d6a3ce309",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000028-0C6F3C2F7902",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "2b288b5ea3554430b376d5f060245302",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000029-D6EAF0A152F7",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "ef01a702aa52488fad7140aad01f2ecd",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000030-1950674BAC6F",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "f66642d1ccf143e3a734472813970f29",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000031-076535FC6052",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "a7030c8f0a97464b84fd7a85e937a07a",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000032-746B1D976DC2",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "2bb7c1269ddf4f32b61fb4b31be5adf2",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000033-E7BD04D9A3E4",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "7ea2c022cd994d52982d840546f79098",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000034-292001867A0F",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "da37df36fb544e2cbe0bbccd4613738c",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000035-5CDCC11C98BB",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "2c36704255e44a95b2ab82544ca5c87f",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000036-DB53CC40E2F5",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "695c3c6b95184763a32b29002b4622d4",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000037-1E87ACE792B4",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "26a1bab2a1fd436eba3e667584ce1fae",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000038-FD1FF39857E4",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "04fae191ff904ef7aa68436a55473d20",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000039-C60447BC82DF",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "b1e4557a6dda4dedad7b05f4d8e0ea4e",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000040-F7ECDCBE02EA",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "94959ae6cc4742cd9e407f2f1ccb669d",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000041-D2C7EE65CD06",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "89c3e2446ad849d7b22c5d110a6e4978",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000042-EEF8F34C02B1",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "0b999ef96e834749970cb28e8d3bf959",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000043-3BF212D1136B",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "1d913c3682a046cdadb76f776a985a3c",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000044-F70D706A12EE",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "5f22bf2af86a4c06bb2a310fb5f400b5",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000045-BE6946BEF495",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "19702e39ba5540548d3422de0217e96c",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000046-EAF1662C2791",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "788129bf722549ce891d9f59534082a0",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000047-C1C81B7BF4D7",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "cfd8d958149945e28e9a61be7bdbee31",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000048-AD0E4D596F42",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "f7ac373e9d6c4f628ed526f543879756",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000049-20CC626E4D8E",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "2ef7ad7b813b450ba4d490eb94b70193",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000050-FC0DC05045F9",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "bcc921a17c4342cdb7955ec5a91348f8",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000051-6AF83209FFD3",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "0eb5f3215bb1488fa07df7917a8cfeca",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000052-AC35BB6D21DE",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "43f4dfce00b443968fb9ca2f6e9a7c1a",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000053-F45E02CDB586",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "2cc623d45e0f4bd7911e3d3b7c71697d",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000054-1C470482DC9C",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "7693ef2c8a9a4d24883c1060147a680a",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000055-5C4E2E3F07A9",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "aeb7d4f0654d49629b418c30488a1165",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000056-BD507B2ED57A",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "74f09837a5454814acfda5912be2f1c9",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000057-57E1B7996653",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "8d9142eb6f7443a2821bfe085d34f4a4",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000058-2CE43FC1E4F7",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "1d12b0fd43d54345856276e46ce00da6",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000059-7E408A5FDB98",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "753b11c87fa04fa8a244adb4f1382a32",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000060-213DF6FE5AFA",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "0639d5da9a1a478eb706f82115115c17",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000061-D2BB85647E4C",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "a43165dc266c47b0b3605ed4acc6202e",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000062-013E09C3AFB9",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "3d56183c775c477ebf76029e4f168308",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000063-46BD75630444",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "58eed8daa65049968e2aecbc1af8eef6",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000064-A92537E8FFA0",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "8263f30ac91b43c5afb71e7514b59870",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000065-090A3EC8AAFB",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "35ed3be14247494db09453a118bcb7cb",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000066-3951C7A522E5",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "a08c18fe7c9b4ad5a2b1acfb75f3dff5",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000067-CC8E50042FE5",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "a3f5723efcdc400fb17ca1a016d66676",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000068-7CBC520D8944",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "68f7a88eae3549958f27e4c7ec22cb56",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000069-167785F9770D",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "a4e2ab7ed6ef4bc18139bf8e9f9a33bb",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000070-3632F07311E9",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "6f247e7c8120414990e5ff59484e241e",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000071-2081D614CFF6",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "eb04c4d148b74e1cbfae00ea8bb06b7e",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000072-5084F077C0B4",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "4b1f9e9633b44e448499344a0234e4e9",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000073-648BCA37774C",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "e8678e171a53481297a02f21caefa6af",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000074-890541ABB527",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "4c4b43bf449641bfabc75c8f69781054",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000075-E337C65FFA31",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "3df19be7b22e43e1bac42fb466b89d16",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000076-566E3DC0DFCE",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "eadc66eb04d2418ab7d4d04c648d061e",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000077-36A3FF687C05",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "c999a064196149e98b2f8fb9bc84028a",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000078-B8BE295DDC6E",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "da69db51162348d3b698fe4a4243e6b0",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000079-8FF17774DBE8",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "9ddb6af06b784b9ca92c094d27dc0f38",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000080-166454614584",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "4decd2c712eb4e53a128e2a957438b36",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000081-524807336034",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "162061055a0246c8bfebe849d9777c95",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000082-85569E1B418E",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "426a36aeff2d4ecc893f5cd55c62cb77",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000083-E160BE515BC9",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "a7d475bf20d74125812e523622943a5a",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000084-ACF09D051255",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "购票成功",
+            "logID": "a47f923b19a64201972c78f9ef4f023d",
+            "operationTime": "2026-12-15T09:59:00+08:00",
+            "operationType": "BOOKING_SUCCESS",
+            "orderID": "AR-00000085-8B9E6A23C9D4",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": ""
+        },
+        {
+            "description": "提交候补",
+            "logID": "7f8cb06fd9664bf796e49807b581fe45",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000001-F8FE93EC4353"
+        },
+        {
+            "description": "提交候补",
+            "logID": "66a6427112e64742aa47eac7112acb6e",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000002-06E1B22E1130"
+        },
+        {
+            "description": "提交候补",
+            "logID": "fac8812b42fd4009bdd149e1b77ff986",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000003-ADD7CAD59CFD"
+        },
+        {
+            "description": "提交候补",
+            "logID": "04ecfc870471489f91d25fc02b1be77c",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000004-370BE9DC6F61"
+        },
+        {
+            "description": "提交候补",
+            "logID": "1b70fdc4de6b4e13b0907c4087a1b88c",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000005-874B20BF870A"
+        },
+        {
+            "description": "提交候补",
+            "logID": "b3936da390d348d5b4b03b94ecbb2112",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000006-9ACFA5159329"
+        },
+        {
+            "description": "提交候补",
+            "logID": "153cf680b94948969653f082bba26818",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000007-A72F169D1A4D"
+        },
+        {
+            "description": "提交候补",
+            "logID": "4008bdb068af480ba10ae39b4a3f03f3",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000008-D1BFB2F704EA"
+        },
+        {
+            "description": "提交候补",
+            "logID": "9473bc0b3cd84d18b12faa5fb0eb646f",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000009-30AD9F0AD22A"
+        },
+        {
+            "description": "提交候补",
+            "logID": "d9d81da26ae5443383bd176a18a24f0c",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000010-80D9439508CB"
+        },
+        {
+            "description": "提交候补",
+            "logID": "5c9b48e7d36046839fe0e2668f782c44",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000011-DE5612008325"
+        },
+        {
+            "description": "提交候补",
+            "logID": "07e56369725e49bc8cb72eaf24c1a752",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000012-C8FF2BF6A42B"
+        },
+        {
+            "description": "提交候补",
+            "logID": "bb2ccaf47d8746cfada81d814477d013",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000013-CFD8A999159E"
+        },
+        {
+            "description": "提交候补",
+            "logID": "48bcd45c56a04f6293b1f325973fe4c7",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000014-29ACC479A32B"
+        },
+        {
+            "description": "提交候补",
+            "logID": "e0c7fbba4004480d9df28bcefcf6e2fb",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000015-84A8646D0BE8"
+        },
+        {
+            "description": "提交候补",
+            "logID": "ea2c618c6f3446f8b97fa1e28250038b",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000016-A91CDAD17920"
+        },
+        {
+            "description": "提交候补",
+            "logID": "8dd95ab1cf0d4c17b646c7569ed505d0",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000017-3837C0F400A7"
+        },
+        {
+            "description": "提交候补",
+            "logID": "022486b600614b78af0ddf49b65cd462",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000018-5A57EAE817B9"
+        },
+        {
+            "description": "提交候补",
+            "logID": "ade496b45bf04258a6700fbb9476a0d5",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000019-6B2A589A228E"
+        },
+        {
+            "description": "提交候补",
+            "logID": "69376da7e6e6480790c2fd0af9780254",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000020-ADD6D597CC68"
+        },
+        {
+            "description": "提交候补",
+            "logID": "0121de9057b8469f95d782e2f471e1d8",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000021-CE52E7F5FEAE"
+        },
+        {
+            "description": "提交候补",
+            "logID": "1211261e67724e00bd5b93da28ede977",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000022-CEB2BC2029C9"
+        },
+        {
+            "description": "提交候补",
+            "logID": "890e209bef334117925508775d35cad7",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000023-F815878C9DB9"
+        },
+        {
+            "description": "提交候补",
+            "logID": "66d4e8a5219242b39198eba85c12bed8",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000024-A0FC120E192A"
+        },
+        {
+            "description": "提交候补",
+            "logID": "d91f22e179cd47088a32c6669a9040c7",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000025-7DABB34815B5"
+        },
+        {
+            "description": "提交候补",
+            "logID": "e587ce0a4e7d460da5b2440f21f1b728",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000026-1A64C92CD8A1"
+        },
+        {
+            "description": "提交候补",
+            "logID": "c1bc9e6dae184dc6bd731a1e71eaae21",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000027-9F160A6709D2"
+        },
+        {
+            "description": "提交候补",
+            "logID": "1fd1f388806a46c195f1b5f87d0b4513",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000028-302F525CB14E"
+        },
+        {
+            "description": "提交候补",
+            "logID": "bddf4f588904431db9fe3cd751c93d2b",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000029-A96BA56524FA"
+        },
+        {
+            "description": "提交候补",
+            "logID": "b690c05ba6914043b78bd0d34d2a88f0",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000030-60B6990B3B50"
+        },
+        {
+            "description": "提交候补",
+            "logID": "2812f958a9d54dcbb006240409120ad3",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000031-F3C1B7630256"
+        },
+        {
+            "description": "提交候补",
+            "logID": "33baef211a1c483faafdda0dc2fe8fbc",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000032-C431A84DFD97"
+        },
+        {
+            "description": "提交候补",
+            "logID": "ebab1a799a404682a2003ddb9c707319",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000033-091338868266"
+        },
+        {
+            "description": "提交候补",
+            "logID": "9c8020465df54fd08f1761fe918b57af",
+            "operationTime": "2026-12-15T10:00:00+08:00",
+            "operationType": "WAITLIST_CREATED",
+            "orderID": "",
+            "result": true,
+            "revision": 1,
+            "waitOrderID": "W000034-1DD64344B377"
+        }
+    ],
+    "orders": [
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261215-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261215",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000001-6D2E731029D8",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青"
+            ],
+            "phoneNumber": "10000000515",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 11700,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261215-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261215",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000002-63BF539A8080",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000115",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261215-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261215",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000003-BDF311B20722",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000215",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261215-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261215",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000004-5769FD03C8A9",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000615",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261215-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261215",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000005-953BA11B0985",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000715",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261216-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261216",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000006-1474656C19C5",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪"
+            ],
+            "phoneNumber": "10000000516",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 15600,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261216-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261216",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000007-4123CCE55BFA",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000116",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261216-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261216",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000008-1AD9DDBB65DF",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000216",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261216-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261216",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000009-599055EB2346",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000616",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261216-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261216",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000010-E7E312ECE6A1",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000716",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261217-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261217",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000011-DB761006D4EB",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪",
+                "韩陆"
+            ],
+            "phoneNumber": "10000000517",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 5,
+            "totalAmount": 19500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261217-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261217",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000012-A2ACD35550E9",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000117",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261217-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261217",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000013-BCB51FC1B5C0",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000217",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261217-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261217",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000014-BAB62C11AF00",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000617",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261217-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261217",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000015-095121FBDD2E",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000717",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261218-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261218",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000016-E56F2E72494D",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪",
+                "韩陆",
+                "齐可"
+            ],
+            "phoneNumber": "10000000518",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 6,
+            "totalAmount": 23400,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261218-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261218",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000017-CFEE7FFB2300",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000118",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261218-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261218",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000018-9564F4B7FDC6",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000218",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261218-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261218",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000019-963ABC8936CF",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000618",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261218-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261218",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000020-C1095FD3FA5E",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000718",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261219-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261219",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000021-425568B7CF70",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪",
+                "韩陆",
+                "齐可",
+                "白洋"
+            ],
+            "phoneNumber": "10000000519",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 7,
+            "totalAmount": 27300,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261219-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261219",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000022-4D280F836FBA",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000119",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261219-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261219",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000023-3CF538230E06",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000219",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261219-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261219",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000024-E2FCC9B09EB2",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000619",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261219-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261219",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000025-2E74FDA4CFAA",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000719",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261220-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261220",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000026-CF147938E232",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青"
+            ],
+            "phoneNumber": "10000000520",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 11700,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261220-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261220",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000027-4A50A7AB9B0C",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000120",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261220-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261220",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000028-0C6F3C2F7902",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000220",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261220-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261220",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000029-D6EAF0A152F7",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000620",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261220-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261220",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000030-1950674BAC6F",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000720",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261221-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261221",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000031-076535FC6052",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪"
+            ],
+            "phoneNumber": "10000000521",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 15600,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261221-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261221",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000032-746B1D976DC2",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000121",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261221-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261221",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000033-E7BD04D9A3E4",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000221",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261221-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261221",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000034-292001867A0F",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000621",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261221-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261221",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000035-5CDCC11C98BB",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000721",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261222-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261222",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000036-DB53CC40E2F5",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪",
+                "韩陆"
+            ],
+            "phoneNumber": "10000000522",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 5,
+            "totalAmount": 19500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261222-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261222",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000037-1E87ACE792B4",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000122",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261222-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261222",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000038-FD1FF39857E4",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000222",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261222-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261222",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000039-C60447BC82DF",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000622",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261222-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261222",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000040-F7ECDCBE02EA",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000722",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261223-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261223",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000041-D2C7EE65CD06",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪",
+                "韩陆",
+                "齐可"
+            ],
+            "phoneNumber": "10000000523",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 6,
+            "totalAmount": 23400,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261223-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261223",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000042-EEF8F34C02B1",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000123",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261223-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261223",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000043-3BF212D1136B",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000223",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261223-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261223",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000044-F70D706A12EE",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000623",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261223-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261223",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000045-BE6946BEF495",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000723",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261224-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261224",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000046-EAF1662C2791",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪",
+                "韩陆",
+                "齐可",
+                "白洋"
+            ],
+            "phoneNumber": "10000000524",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 7,
+            "totalAmount": 27300,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261224-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261224",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000047-C1C81B7BF4D7",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000124",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261224-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261224",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000048-AD0E4D596F42",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000224",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261224-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261224",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000049-20CC626E4D8E",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000624",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261224-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261224",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000050-FC0DC05045F9",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000724",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261225-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261225",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000051-6AF83209FFD3",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青"
+            ],
+            "phoneNumber": "10000000525",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 11700,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261225-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261225",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000052-AC35BB6D21DE",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000125",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261225-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261225",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000053-F45E02CDB586",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000225",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261225-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261225",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000054-1C470482DC9C",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000625",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261225-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261225",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000055-5C4E2E3F07A9",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000725",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261226-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261226",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000056-BD507B2ED57A",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪"
+            ],
+            "phoneNumber": "10000000526",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 15600,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261226-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261226",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000057-57E1B7996653",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000126",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261226-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261226",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000058-2CE43FC1E4F7",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000226",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261226-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261226",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000059-7E408A5FDB98",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000626",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261226-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261226",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000060-213DF6FE5AFA",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000726",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261227-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261227",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000061-D2BB85647E4C",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪",
+                "韩陆"
+            ],
+            "phoneNumber": "10000000527",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 5,
+            "totalAmount": 19500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261227-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261227",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000062-013E09C3AFB9",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000127",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261227-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261227",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000063-46BD75630444",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000227",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261227-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261227",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000064-A92537E8FFA0",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000627",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261227-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261227",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000065-090A3EC8AAFB",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000727",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261228-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261228",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000066-3951C7A522E5",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪",
+                "韩陆",
+                "齐可"
+            ],
+            "phoneNumber": "10000000528",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 6,
+            "totalAmount": 23400,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261228-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261228",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000067-CC8E50042FE5",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000128",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261228-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261228",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000068-7CBC520D8944",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000228",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261228-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261228",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000069-167785F9770D",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000628",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261228-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261228",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000070-3632F07311E9",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000728",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261229-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261229",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000071-2081D614CFF6",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪",
+                "韩陆",
+                "齐可",
+                "白洋"
+            ],
+            "phoneNumber": "10000000529",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 7,
+            "totalAmount": 27300,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261229-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261229",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000072-5084F077C0B4",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000129",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261229-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261229",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000073-648BCA37774C",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000229",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261229-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261229",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000074-890541ABB527",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000629",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261229-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261229",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000075-E337C65FFA31",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000729",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261230-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261230",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000076-566E3DC0DFCE",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青"
+            ],
+            "phoneNumber": "10000000530",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 11700,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261230-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261230",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000077-36A3FF687C05",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000130",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261230-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261230",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000078-B8BE295DDC6E",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000230",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261230-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261230",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000079-8FF17774DBE8",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000630",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261230-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261230",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000080-166454614584",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000730",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G701-20261231-5",
+            "legs": [
+                {
+                    "farePerTicket": 3900,
+                    "fromIndex": 0,
+                    "runID": "SIM-G701-20261231",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D"
+                    ],
+                    "toIndex": 2
+                }
+            ],
+            "orderID": "AR-00000081-524807336034",
+            "passengerNames": [
+                "顾秋",
+                "李航",
+                "田青",
+                "安琪"
+            ],
+            "phoneNumber": "10000000531",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 15600,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-D305-20261231-1",
+            "legs": [
+                {
+                    "farePerTicket": 6550,
+                    "fromIndex": 0,
+                    "runID": "SIM-D305-20261231",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C",
+                        "01-01D",
+                        "01-01F",
+                        "02-01A",
+                        "02-01B",
+                        "02-01C",
+                        "02-01D",
+                        "02-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000082-85569E1B418E",
+            "passengerNames": [
+                "林晓",
+                "沈舟",
+                "何悦",
+                "方辰",
+                "陆言",
+                "许宁",
+                "陈朔",
+                "叶晴",
+                "周霖",
+                "孟星"
+            ],
+            "phoneNumber": "10000000131",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 10,
+            "totalAmount": 65500,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G815-20261231-2",
+            "legs": [
+                {
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "runID": "SIM-G815-20261231",
+                    "seatClass": "first",
+                    "seatIDs": [
+                        "03-01A",
+                        "03-01C",
+                        "03-01D",
+                        "03-01F"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000083-E160BE515BC9",
+            "passengerNames": [
+                "苏禾",
+                "姜宁",
+                "江宇",
+                "程音"
+            ],
+            "phoneNumber": "10000000231",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 4,
+            "totalAmount": 68000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-G915-20261231-6",
+            "legs": [
+                {
+                    "farePerTicket": 25500,
+                    "fromIndex": 0,
+                    "runID": "SIM-G915-20261231",
+                    "seatClass": "business",
+                    "seatIDs": [
+                        "04-01A",
+                        "04-01C"
+                    ],
+                    "toIndex": 4
+                }
+            ],
+            "orderID": "AR-00000084-ACF09D051255",
+            "passengerNames": [
+                "唐歌",
+                "严一"
+            ],
+            "phoneNumber": "10000000631",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 2,
+            "totalAmount": 51000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        },
+        {
+            "changeHistory": [
+            ],
+            "createTime": "2026-12-15T09:59:00+08:00",
+            "expectedLegCount": 1,
+            "idempotencyKey": "practice-dec26-SIM-C202-20261231-7",
+            "legs": [
+                {
+                    "farePerTicket": 3000,
+                    "fromIndex": 0,
+                    "runID": "SIM-C202-20261231",
+                    "seatClass": "second",
+                    "seatIDs": [
+                        "01-01A",
+                        "01-01B",
+                        "01-01C"
+                    ],
+                    "toIndex": 1
+                }
+            ],
+            "orderID": "AR-00000085-8B9E6A23C9D4",
+            "passengerNames": [
+                "吴文",
+                "王珂",
+                "钟林"
+            ],
+            "phoneNumber": "10000000731",
+            "refund": null,
+            "status": "ACTIVE",
+            "ticketCount": 3,
+            "totalAmount": 9000,
+            "updatedAt": "2026-12-15T09:59:00+08:00"
+        }
+    ],
+    "pendingInventoryEvents": [
+    ],
+    "processedInventoryEventIDs": [
+    ],
+    "revision": 1,
+    "schemaVersion": 4,
+    "updatedAt": "2026-12-15T10:00:00+08:00",
+    "waitOrders": [
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-15T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261215-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-15T22:46:00+08:00",
+                    "departureTime": "2026-12-15T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261215",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000315",
+            "sequenceNumber": 1,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000001-F8FE93EC4353"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-15T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261215-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-15T22:46:00+08:00",
+                    "departureTime": "2026-12-15T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261215",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000415",
+            "sequenceNumber": 2,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000002-06E1B22E1130"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-16T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261216-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-16T22:46:00+08:00",
+                    "departureTime": "2026-12-16T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261216",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000316",
+            "sequenceNumber": 3,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000003-ADD7CAD59CFD"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-16T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261216-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-16T22:46:00+08:00",
+                    "departureTime": "2026-12-16T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261216",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000416",
+            "sequenceNumber": 4,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000004-370BE9DC6F61"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-17T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261217-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-17T22:46:00+08:00",
+                    "departureTime": "2026-12-17T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261217",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000317",
+            "sequenceNumber": 5,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000005-874B20BF870A"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-17T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261217-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-17T22:46:00+08:00",
+                    "departureTime": "2026-12-17T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261217",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000417",
+            "sequenceNumber": 6,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000006-9ACFA5159329"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-18T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261218-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-18T22:46:00+08:00",
+                    "departureTime": "2026-12-18T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261218",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000318",
+            "sequenceNumber": 7,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000007-A72F169D1A4D"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-18T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261218-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-18T22:46:00+08:00",
+                    "departureTime": "2026-12-18T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261218",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000418",
+            "sequenceNumber": 8,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000008-D1BFB2F704EA"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-19T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261219-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-19T22:46:00+08:00",
+                    "departureTime": "2026-12-19T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261219",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000319",
+            "sequenceNumber": 9,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000009-30AD9F0AD22A"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-19T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261219-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-19T22:46:00+08:00",
+                    "departureTime": "2026-12-19T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261219",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000419",
+            "sequenceNumber": 10,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000010-80D9439508CB"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-20T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261220-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-20T22:46:00+08:00",
+                    "departureTime": "2026-12-20T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261220",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000320",
+            "sequenceNumber": 11,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000011-DE5612008325"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-20T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261220-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-20T22:46:00+08:00",
+                    "departureTime": "2026-12-20T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261220",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000420",
+            "sequenceNumber": 12,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000012-C8FF2BF6A42B"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-21T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261221-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-21T22:46:00+08:00",
+                    "departureTime": "2026-12-21T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261221",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000321",
+            "sequenceNumber": 13,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000013-CFD8A999159E"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-21T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261221-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-21T22:46:00+08:00",
+                    "departureTime": "2026-12-21T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261221",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000421",
+            "sequenceNumber": 14,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000014-29ACC479A32B"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-22T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261222-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-22T22:46:00+08:00",
+                    "departureTime": "2026-12-22T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261222",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000322",
+            "sequenceNumber": 15,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000015-84A8646D0BE8"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-22T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261222-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-22T22:46:00+08:00",
+                    "departureTime": "2026-12-22T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261222",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000422",
+            "sequenceNumber": 16,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000016-A91CDAD17920"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-23T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261223-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-23T22:46:00+08:00",
+                    "departureTime": "2026-12-23T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261223",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000323",
+            "sequenceNumber": 17,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000017-3837C0F400A7"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-23T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261223-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-23T22:46:00+08:00",
+                    "departureTime": "2026-12-23T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261223",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000423",
+            "sequenceNumber": 18,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000018-5A57EAE817B9"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-24T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261224-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-24T22:46:00+08:00",
+                    "departureTime": "2026-12-24T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261224",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000324",
+            "sequenceNumber": 19,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000019-6B2A589A228E"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-24T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261224-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-24T22:46:00+08:00",
+                    "departureTime": "2026-12-24T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261224",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000424",
+            "sequenceNumber": 20,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000020-ADD6D597CC68"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-25T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261225-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-25T22:46:00+08:00",
+                    "departureTime": "2026-12-25T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261225",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000325",
+            "sequenceNumber": 21,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000021-CE52E7F5FEAE"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-25T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261225-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-25T22:46:00+08:00",
+                    "departureTime": "2026-12-25T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261225",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000425",
+            "sequenceNumber": 22,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000022-CEB2BC2029C9"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-26T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261226-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-26T22:46:00+08:00",
+                    "departureTime": "2026-12-26T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261226",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000326",
+            "sequenceNumber": 23,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000023-F815878C9DB9"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-26T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261226-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-26T22:46:00+08:00",
+                    "departureTime": "2026-12-26T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261226",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000426",
+            "sequenceNumber": 24,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000024-A0FC120E192A"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-27T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261227-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-27T22:46:00+08:00",
+                    "departureTime": "2026-12-27T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261227",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000327",
+            "sequenceNumber": 25,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000025-7DABB34815B5"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-27T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261227-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-27T22:46:00+08:00",
+                    "departureTime": "2026-12-27T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261227",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000427",
+            "sequenceNumber": 26,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000026-1A64C92CD8A1"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-28T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261228-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-28T22:46:00+08:00",
+                    "departureTime": "2026-12-28T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261228",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000328",
+            "sequenceNumber": 27,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000027-9F160A6709D2"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-28T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261228-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-28T22:46:00+08:00",
+                    "departureTime": "2026-12-28T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261228",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000428",
+            "sequenceNumber": 28,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000028-302F525CB14E"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-29T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261229-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-29T22:46:00+08:00",
+                    "departureTime": "2026-12-29T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261229",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000329",
+            "sequenceNumber": 29,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000029-A96BA56524FA"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-29T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261229-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-29T22:46:00+08:00",
+                    "departureTime": "2026-12-29T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261229",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000429",
+            "sequenceNumber": 30,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000030-60B6990B3B50"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-30T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261230-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-30T22:46:00+08:00",
+                    "departureTime": "2026-12-30T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261230",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000330",
+            "sequenceNumber": 31,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000031-F3C1B7630256"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-30T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261230-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-30T22:46:00+08:00",
+                    "departureTime": "2026-12-30T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261230",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000430",
+            "sequenceNumber": 32,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000032-C431A84DFD97"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-31T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261231-3",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-31T22:46:00+08:00",
+                    "departureTime": "2026-12-31T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261231",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "夏雨",
+                "余安",
+                "邓月"
+            ],
+            "phoneNumber": "10000000331",
+            "sequenceNumber": 33,
+            "status": "WAITING",
+            "ticketCount": 3,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000033-091338868266"
+        },
+        {
+            "attemptCount": 0,
+            "bypassCount": 0,
+            "createTime": "2026-12-15T10:00:00+08:00",
+            "deadlineAt": "2026-12-31T20:50:00+08:00",
+            "departureCutoffMinutes": 30,
+            "expectedLegCount": 1,
+            "fulfilledOrderID": "",
+            "idempotencyKey": "practice-dec26-SIM-G815-20261231-4",
+            "lastAttemptAt": null,
+            "lastFailureReason": "",
+            "legs": [
+                {
+                    "allowFallback": false,
+                    "arrivalTime": "2026-12-31T22:46:00+08:00",
+                    "departureTime": "2026-12-31T21:20:00+08:00",
+                    "farePerTicket": 17000,
+                    "fromIndex": 0,
+                    "fromStation": "云港东",
+                    "preferredCarriage": null,
+                    "runID": "SIM-G815-20261231",
+                    "seatClass": "first",
+                    "seatPosition": null,
+                    "toIndex": 4,
+                    "toStation": "岚城南",
+                    "trainNumber": "G815"
+                }
+            ],
+            "maxWaitMinutes": 44640,
+            "passengerNames": [
+                "罗川",
+                "陆遥"
+            ],
+            "phoneNumber": "10000000431",
+            "sequenceNumber": 34,
+            "status": "WAITING",
+            "ticketCount": 2,
+            "updatedAt": "2026-12-15T10:00:00+08:00",
+            "waitOrderID": "W000034-1DD64344B377"
+        }
+    ]
+}

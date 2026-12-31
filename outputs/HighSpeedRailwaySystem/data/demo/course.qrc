@@ -1,0 +1,8 @@
+<!-- 课程设计测试数据，只从独立演示入口加载。 -->
+<RCC>
+    <qresource prefix="/demo">
+        <file>trains.json</file>
+        <file>wait-passengers.json</file>
+        <file>demo-orders.json</file>
+    </qresource>
+</RCC>

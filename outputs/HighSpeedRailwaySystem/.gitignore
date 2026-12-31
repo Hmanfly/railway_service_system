@@ -1,0 +1,12 @@
+# 只跟踪源文件、文档、资源，不跟踪本机配置和业务状态。
+/build*/
+/out/
+CMakeUserPresets.json
+*.user*
+.qtcreator/
+.vs/
+.DS_Store
+/data/*.json
+/data/*.jsonl
+/data/backup/*
+!/data/backup/.gitkeep

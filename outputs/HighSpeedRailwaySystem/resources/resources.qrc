@@ -1,0 +1,27 @@
+<!-- 编译进应用和 UI 测试的主题资源。 -->
+<RCC>
+    <qresource prefix="/">
+        <file>styles/aurora.qss</file>
+        <file>images/express.svg</file>
+        <file>icons/home.svg</file>
+        <file>icons/search.svg</file>
+        <file>icons/transfer.svg</file>
+        <file>icons/orders.svg</file>
+        <file>icons/wait.svg</file>
+        <file>icons/seat.svg</file>
+        <file>icons/chart.svg</file>
+        <file>icons/train.svg</file>
+        <file>icons/log.svg</file>
+        <file>icons/settings.svg</file>
+        <file>icons/menu.svg</file>
+        <file>icons/user.svg</file>
+        <file>icons/calendar.svg</file>
+        <file>icons/ticket.svg</file>
+        <file>icons/refund.svg</file>
+        <file>icons/wallet.svg</file>
+        <file>icons/info.svg</file>
+        <file>icons/check.svg</file>
+        <file>icons/lock.svg</file>
+        <file>icons/brand.svg</file>
+    </qresource>
+</RCC>

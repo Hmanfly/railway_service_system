@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "mode": "demo",
+  "revision": 8,
+  "nextOrderSequence": 9,
+  "updatedAt": "2026-12-17T15:08:00+08:00",
+  "orders": [
+    {
+      "orderID": "COURSE-01",
+      "phoneNumber": "13000000001",
+      "status": "ACTIVE",
+      "createTime": "2026-12-17T15:01:00+08:00",
+      "updatedAt": "2026-12-17T15:01:00+08:00",
+      "ticketCount": 1,
+      "passengerNames": [
+        "模拟乘客1-1"
+      ],
+      "expectedLegCount": 1,
+      "legs": [
+        {
+          "runID": "DEMO-N1",
+          "fromIndex": 0,
+          "toIndex": 1,
+          "seatIDs": [
+            "01-01A"
+          ],
+          "seatClass": "second",
+          "farePerTicket": 1700
+        }
+      ],
+      "totalAmount": 1700,
+      "idempotencyKey": "course-COURSE-01"
+    },
+    {
+      "orderID": "COURSE-02",
+      "phoneNumber": "13000000002",
+      "status": "ACTIVE",
+      "createTime": "2026-12-17T15:02:00+08:00",
+      "updatedAt": "2026-12-17T15:02:00+08:00",
+      "ticketCount": 1,
+      "passengerNames": [
+        "模拟乘客2-1"
+      ],
+      "expectedLegCount": 1,
+      "legs": [
+        {
+          "runID": "DEMO-N1",
+          "fromIndex": 1,
+          "toIndex": 3,
+          "seatIDs": [
+            "01-01A"
+          ],
+          "seatClass": "second",
+          "farePerTicket": 3850
+        }
+      ],
+      "totalAmount": 3850,
+      "idempotencyKey": "course-COURSE-02"
+    },
+    {
+      "orderID": "COURSE-03",
+      "phoneNumber": "13000000003",
+      "status": "ACTIVE",
+      "createTime": "2026-12-17T15:03:00+08:00",
+      "updatedAt": "2026-12-17T15:03:00+08:00",
+      "ticketCount": 1,
+      "passengerNames": [
+        "模拟乘客3-1"
+      ],
+      "expectedLegCount": 1,
+      "legs": [
+        {
+          "runID": "DEMO-N1",
+          "fromIndex": 0,
+          "toIndex": 2,
+          "seatIDs": [
+            "01-01B"
+          ],
+          "seatClass": "second",
+          "farePerTicket": 3900
+        }
+      ],
+      "totalAmount": 3900,
+      "idempotencyKey": "course-COURSE-03"
+    },
+    {
+      "orderID": "COURSE-04",
+      "phoneNumber": "13000000004",
+      "status": "ACTIVE",
+      "createTime": "2026-12-17T15:04:00+08:00",
+      "updatedAt": "2026-12-17T15:04:00+08:00",
+      "ticketCount": 1,
+      "passengerNames": [
+        "模拟乘客4-1"
+      ],
+      "expectedLegCount": 1,
+      "legs": [
+        {
+          "runID": "DEMO-N1",
+          "fromIndex": 2,
+          "toIndex": 4,
+          "seatIDs": [
+            "01-01D"
+          ],
+          "seatClass": "second",
+          "farePerTicket": 4100
+        }
+      ],
+      "totalAmount": 4100,
+      "idempotencyKey": "course-COURSE-04"
+    },
+    {
+      "orderID": "COURSE-05",
+      "phoneNumber": "13000000005",
+      "status": "ACTIVE",
+      "createTime": "2026-12-17T15:05:00+08:00",
+      "updatedAt": "2026-12-17T15:05:00+08:00",
+      "ticketCount": 2,
+      "passengerNames": [
+        "模拟乘客5-1",
+        "模拟乘客5-2"
+      ],
+      "expectedLegCount": 1,
+      "legs": [
+        {
+          "runID": "DEMO-N1",
+          "fromIndex": 1,
+          "toIndex": 4,
+          "seatIDs": [
+            "02-01B",
+            "02-01C"
+          ],
+          "seatClass": "second",
+          "farePerTicket": 6300
+        }
+      ],
+      "totalAmount": 12600,
+      "idempotencyKey": "course-COURSE-05"
+    },
+    {
+      "orderID": "COURSE-06",
+      "phoneNumber": "13000000006",
+      "status": "ACTIVE",
+      "createTime": "2026-12-17T15:06:00+08:00",
+      "updatedAt": "2026-12-17T15:06:00+08:00",
+      "ticketCount": 1,
+      "passengerNames": [
+        "模拟乘客6-1"
+      ],
+      "expectedLegCount": 1,
+      "legs": [
+        {
+          "runID": "DEMO-N1",
+          "fromIndex": 2,
+          "toIndex": 3,
+          "seatIDs": [
+            "03-01F"
+          ],
+          "seatClass": "first",
+          "farePerTicket": 3300
+        }
+      ],
+      "totalAmount": 3300,
+      "idempotencyKey": "course-COURSE-06"
+    },
+    {
+      "orderID": "COURSE-07",
+      "phoneNumber": "13000000007",
+      "status": "ACTIVE",
+      "createTime": "2026-12-17T15:07:00+08:00",
+      "updatedAt": "2026-12-17T15:07:00+08:00",
+      "ticketCount": 2,
+      "passengerNames": [
+        "模拟乘客7-1",
+        "模拟乘客7-2"
+      ],
+      "expectedLegCount": 1,
+      "legs": [
+        {
+          "runID": "DEMO-E1",
+          "fromIndex": 0,
+          "toIndex": 2,
+          "seatIDs": [
+            "01-01A",
+            "01-01B"
+          ],
+          "seatClass": "second",
+          "farePerTicket": 3200
+        }
+      ],
+      "totalAmount": 6400,
+      "idempotencyKey": "course-COURSE-07"
+    },
+    {
+      "orderID": "COURSE-08",
+      "phoneNumber": "13000000008",
+      "status": "ACTIVE",
+      "createTime": "2026-12-17T15:08:00+08:00",
+      "updatedAt": "2026-12-17T15:08:00+08:00",
+      "ticketCount": 10,
+      "passengerNames": [
+        "模拟乘客8-1",
+        "模拟乘客8-2",
+        "模拟乘客8-3",
+        "模拟乘客8-4",
+        "模拟乘客8-5",
+        "模拟乘客8-6",
+        "模拟乘客8-7",
+        "模拟乘客8-8",
+        "模拟乘客8-9",
+        "模拟乘客8-10"
+      ],
+      "expectedLegCount": 1,
+      "legs": [
+        {
+          "runID": "DEMO-S1",
+          "fromIndex": 1,
+          "toIndex": 2,
+          "seatIDs": [
+            "01-01A",
+            "01-01B",
+            "01-01C",
+            "01-01D",
+            "01-01F",
+            "02-01A",
+            "02-01B",
+            "02-01C",
+            "02-01D",
+            "02-01F"
+          ],
+          "seatClass": "second",
+          "farePerTicket": 2400
+        }
+      ],
+      "totalAmount": 24000,
+      "idempotencyKey": "course-COURSE-08"
+    }
+  ]
+}
