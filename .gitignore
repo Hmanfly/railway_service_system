@@ -3,10 +3,6 @@
 /历史归档/
 /build*/
 /out/
-/outputs/build*/
-/outputs/HighSpeedRailwaySystem/data/*
-!/outputs/HighSpeedRailwaySystem/data/demo/
-!/outputs/HighSpeedRailwaySystem/data/backup/
 cmake-build-*/
 CMakeUserPresets.json
 CMakeCache.txt
@@ -45,8 +41,11 @@ admin.json
 workspace.ini
 
 # 票务状态只允许跟踪已核对的课程夹具和初始模拟数据
+/data/*
+!/data/demo/
+!/data/backup/
 **/backup/*
-!/outputs/HighSpeedRailwaySystem/data/backup/.gitkeep
+!/data/backup/.gitkeep
 **/Practice/
 **/Local/
 *.lock
@@ -54,12 +53,12 @@ workspace.ini
 state.json
 settings.json
 trains.json
-!/outputs/HighSpeedRailwaySystem/data/demo/trains.json
-/outputs/模拟数据/*
-!/outputs/模拟数据/模拟旅客查询表.md
-!/outputs/模拟数据/trains.json
-!/outputs/模拟数据/state.json
-!/outputs/模拟数据/operation_logs.jsonl
+!/data/demo/trains.json
+/模拟数据/*
+!/模拟数据/模拟旅客查询表.md
+!/模拟数据/trains.json
+!/模拟数据/state.json
+!/模拟数据/operation_logs.jsonl
 
 # 报告、答辩、界面截图和历史展示页仅留在本地
 *.doc
@@ -72,12 +71,11 @@ trains.json
 *.mov
 *.mp4
 *.gif
-/outputs/HighSpeedRailwaySystem/README.md
-/outputs/HighSpeedRailwaySystem/docs/*.png
-/outputs/HighSpeedRailwaySystem/docs/DEFENSE_GUIDE.md
-/outputs/HighSpeedRailwaySystem/docs/DEMO_GUIDE.md
-/outputs/HighSpeedRailwaySystem/docs/UI_REVIEW.md
-/outputs/HighSpeedRailwaySystem/docs/FINAL_ACCEPTANCE_CHECKLIST.md
-/outputs/HighSpeedRailwaySystem/docs/REQUIREMENTS_MATRIX.md
-/outputs/HighSpeedRailwaySystem/docs/TEST_PLAN.md
-/outputs/HighSpeedRailwaySystem/docs/CODE_READING_GUIDE.md
+/docs/*.png
+/docs/DEFENSE_GUIDE.md
+/docs/DEMO_GUIDE.md
+/docs/UI_REVIEW.md
+/docs/FINAL_ACCEPTANCE_CHECKLIST.md
+/docs/REQUIREMENTS_MATRIX.md
+/docs/TEST_PLAN.md
+/docs/CODE_READING_GUIDE.md
