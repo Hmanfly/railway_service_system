@@ -1,3 +1,11 @@
+# 工程文件索引
+
+从[项目结构说明](../项目结构说明.md)查看目录及 CMake 目标，从[代码说明](../代码说明.md)按业务查源码。工程入口是根目录的 [CMakeLists.txt](../CMakeLists.txt) 和 [main.cpp](../main.cpp)。[模拟数据](../模拟数据/)与 [src](../src/) 并列，[编译资源](../data/demo/)留在 `data/demo/`。
+
+以下按版本记录文件变更。其中部分历史验收资料仅在本地归档中保留。
+
+---
+
 # v1.2.2 模拟旅客与候补
 
 - 新增 `src/infrastructure/PracticePassengers.cpp` 和 `tests/test_december.cpp`。

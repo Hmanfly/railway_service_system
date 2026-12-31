@@ -1,3 +1,13 @@
+# v1.2.2 应用与模拟数据
+
+程序从 [main.cpp](../main.cpp) 进入 [PassengerWindow](../src/ui/PassengerWindow.cpp)。默认启动读取记住的工作区，首次使用内置线路时由 [PracticeSchedule](../src/infrastructure/PracticeSchedule.cpp) 补充排班，[PracticePassengers](../src/infrastructure/PracticePassengers.cpp) 通过票务事务生成模拟订单和候补。
+
+[根目录的模拟数据](../模拟数据/)是可复制的初始快照。启动时通过 `--practice-dir` 选择其副本，独立于编入应用的 [线路模板](../data/demo/course.qrc)。普通目录走 `--data-dir`，不自动添加模拟订单。见[数据与启动方式](../README.md#使用模拟数据)。
+
+下文按版本记录各模块的设计演进。
+
+---
+
 # v1.2.0 旅客窗口和后台会话
 
 - main.cpp 只创建 PassengerWindow。TicketPage 共享站点、日期、人数与席别，修改输入即撤下旧结果。直达截止过滤使用 TrainSearchService 的附加条件，中转在 DFS 收集阶段排除单段路线，均早于限制返回条数。改签继续比较全部可行路线。
